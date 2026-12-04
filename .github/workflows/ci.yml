@@ -33,7 +33,7 @@ env:
 jobs:
   detect:
     name: Detect
-    runs-on: blacksmith-2vcpu-ubuntu-2404
+    runs-on: ubuntu-latest
     outputs:
       client: ${{ steps.d.outputs.client }}
       server: ${{ steps.d.outputs.server }}
@@ -339,7 +339,7 @@ jobs:
     name: CI
     needs: [detect, nucleo, app-estatico, app-testes, e2e, server-testes, server-clippy, desktop]
     if: always()
-    runs-on: blacksmith-2vcpu-ubuntu-2404
+    runs-on: ubuntu-latest
     steps:
       - name: Gate
         env:

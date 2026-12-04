@@ -15,7 +15,7 @@ concurrency:
 jobs:
   detect:
     name: Detect
-    runs-on: blacksmith-2vcpu-ubuntu-2404
+    runs-on: ubuntu-latest
     permissions:
       contents: write
     outputs:
